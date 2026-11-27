@@ -89,7 +89,7 @@ const AgaresCMSSetup = {
     { file: 'agares_cms_sites.jpg', caption: 'Multi-site manager — every client website in one place, published status at a glance.' },
     { file: 'agares_cms_edit.jpg', caption: 'Content editor — TinyMCE, custom field blocks (gallery, header, rich text), Content/Settings/SEO tabs.' },
     { file: 'agares_cms_cookies.jpg', caption: 'Cookie & GDPR module — SaaS scanner integration, consent configuration, and scan history.' },
-    { file: 'agares_cms_permissions.jpg', caption: 'Role-based access control — per-site View/Edit/Categories/Articles matrix + granular CMS permission tabs.' },
+    { file: 'agares_cms_permissions.jpg', caption: 'Role-based access control — roles, the users in each role, and granular permissions managed from the admin.' },
     { file: 'agares_cms_payments.jpg', caption: 'Payment gateways — Stripe, PayU, P24, PayPal, and Manual configured per-environment from the admin.' },
     { file: 'agares_cms_settings.jpg', caption: 'Site settings — General, Security, Social Media, SEO, Add-ons, and Custom tabs per site.' },
     { file: 'agares_cms_settings_addons.jpg', caption: 'Add-ons panel — feature-flag toggles for eCommerce, Newsletter, API, Forum, reservations, and more.' },

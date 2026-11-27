@@ -57,6 +57,7 @@
                             "Agares SaaS.exe": { "type": "Setup", "title": "Agares SaaS\nSetup.exe", "template": "agaressaasSetup" },
                             "Personal HQ.exe": { "type": "Setup", "title": "Personal HQ\nSetup.exe", "template": "personalhqSetup" },
                             "Party APP.exe": { "type": "Setup", "title": "Party APP\nSetup.exe", "template": "benderSetup" },
+                            "Party APP Mobile.exe": { "type": "Setup", "title": "Party APP Mobile\nSetup.exe", "template": "bendermobileSetup" },
                             "Cookie Scanner.exe": { "type": "Setup", "title": "Cookie Scanner\nSetup.exe", "template": "cookiescannerSetup" },
                             "RAG Chatbot.exe": { "type": "Setup", "title": "RAG Chatbot\nSetup.exe", "template": "ragchatbotSetup" },
                             "PiesCiMordeLizal.exe": { "type": "Setup", "title": "PiesCiMordeLizal\nSetup.exe", "template": "piescimordelizalSetup" }
@@ -116,8 +117,12 @@
                                 "bender_landing":           { "type": "Image", "title": "landing.jpg",         "template": "bender_landing_raw.jpg",         "image": "bender_landing_raw.jpg" },
                                 "bender_home":              { "type": "Image", "title": "home.jpg",            "template": "bender_home_raw.jpg",            "image": "bender_home_raw.jpg" },
                                 "bender_nhie":              { "type": "Image", "title": "nhie.jpg",            "template": "bender_nhie_raw.jpg",            "image": "bender_nhie_raw.jpg" },
-                                "bender_nhie_card":         { "type": "Image", "title": "nhie\ncard.jpg",      "template": "bender_nhie_card_raw.jpg",       "image": "bender_nhie_card_raw.jpg" },
                                 "bender_tod":               { "type": "Image", "title": "tod.jpg",             "template": "bender_tod_raw.jpg",             "image": "bender_tod_raw.jpg" },
+                                "bender_quiz":              { "type": "Image", "title": "quiz.jpg",            "template": "bender_quiz_raw.jpg",            "image": "bender_quiz_raw.jpg" },
+                                "bender_worldsend":         { "type": "Image", "title": "worlds\nend.jpg",     "template": "bender_worldsend_raw.jpg",       "image": "bender_worldsend_raw.jpg" },
+                                "bender_donate":            { "type": "Image", "title": "donate.jpg",          "template": "bender_donate_raw.jpg",          "image": "bender_donate_raw.jpg" },
+                                "bender_profile":           { "type": "Image", "title": "profile.jpg",         "template": "bender_profile_raw.jpg",         "image": "bender_profile_raw.jpg" },
+                                "bender_agegate":           { "type": "Image", "title": "age\ngate.jpg",       "template": "bender_agegate_raw.jpg",         "image": "bender_agegate_raw.jpg" },
                                 "bender_admin":             { "type": "Image", "title": "admin.jpg",           "template": "bender_admin_raw.jpg",           "image": "bender_admin_raw.jpg" },
                                 "bender_admin_questions":   { "type": "Image", "title": "admin\nquestions.jpg","template": "bender_admin_questions_raw.jpg", "image": "bender_admin_questions_raw.jpg" }
                             }
