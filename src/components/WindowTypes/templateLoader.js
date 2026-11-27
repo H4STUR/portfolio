@@ -11,6 +11,8 @@ const loadTemplate = async (template) => {
         return (await import('../Templates/Setup/agarescmsSetup')).default;
       case 'benderSetup':
         return (await import('../Templates/Setup/benderSetup')).default;
+      case 'bendermobileSetup':
+        return (await import('../Templates/Setup/bendermobileSetup')).default;
       case 'cookiescannerSetup':
         return (await import('../Templates/Setup/cookiescannerSetup')).default;
       case 'agaressaasSetup':

@@ -1,5 +1,6 @@
 import AgaresCMSSetup from './agarescmsSetup';
 import BenderSetup from './benderSetup';
+import BenderMobileSetup from './bendermobileSetup';
 import CookieScannerSetup from './cookiescannerSetup';
 import AgaresSaaSSetup from './agaressaasSetup';
 import RAGChatbotSetup from './ragchatbotSetup';
@@ -54,6 +55,13 @@ const projectRegistry = [
     data: BenderSetup,
     installDate: '2025-12',
     size: '1.1 GB',
+    usage: 'Frequently',
+  },
+  {
+    template: 'bendermobileSetup',
+    data: BenderMobileSetup,
+    installDate: '2026-07',
+    size: '86 MB',
     usage: 'Frequently',
   },
 ];

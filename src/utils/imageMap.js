@@ -29,10 +29,20 @@ import agares_cms_payments from '../assets/images/projects/agarescms/agares_cms_
 import bender_landing_raw from '../assets/images/projects/bender/bender_landing_raw.jpg';
 import bender_home_raw from '../assets/images/projects/bender/bender_home_raw.jpg';
 import bender_nhie_raw from '../assets/images/projects/bender/bender_nhie_raw.jpg';
-import bender_nhie_card_raw from '../assets/images/projects/bender/bender_nhie_card_raw.jpg';
 import bender_tod_raw from '../assets/images/projects/bender/bender_tod_raw.jpg';
 import bender_admin_raw from '../assets/images/projects/bender/bender_admin_raw.jpg';
 import bender_admin_questions_raw from '../assets/images/projects/bender/bender_admin_questions_raw.jpg';
+import bender_quiz_raw from '../assets/images/projects/bender/bender_quiz_raw.jpg';
+import bender_worldsend_raw from '../assets/images/projects/bender/bender_worldsend_raw.jpg';
+import bender_donate_raw from '../assets/images/projects/bender/bender_donate_raw.jpg';
+import bender_profile_raw from '../assets/images/projects/bender/bender_profile_raw.jpg';
+import bender_agegate_raw from '../assets/images/projects/bender/bender_agegate_raw.jpg';
+import bendermobile_home from '../assets/images/projects/bendermobile/bendermobile_home.jpg';
+import bendermobile_nhie from '../assets/images/projects/bendermobile/bendermobile_nhie.jpg';
+import bendermobile_tod from '../assets/images/projects/bendermobile/bendermobile_tod.jpg';
+import bendermobile_quiz from '../assets/images/projects/bendermobile/bendermobile_quiz.jpg';
+import bendermobile_worldsend from '../assets/images/projects/bendermobile/bendermobile_worldsend.jpg';
+import bendermobile_profile from '../assets/images/projects/bendermobile/bendermobile_profile.jpg';
 
 // piescimordelizal
 import pcml_home from '../assets/images/projects/piescimordelizal/pcml-home.jpg';
@@ -96,10 +106,20 @@ const imageMap = {
   'bender_landing_raw.jpg': bender_landing_raw,
   'bender_home_raw.jpg': bender_home_raw,
   'bender_nhie_raw.jpg': bender_nhie_raw,
-  'bender_nhie_card_raw.jpg': bender_nhie_card_raw,
   'bender_tod_raw.jpg': bender_tod_raw,
   'bender_admin_raw.jpg': bender_admin_raw,
   'bender_admin_questions_raw.jpg': bender_admin_questions_raw,
+  'bender_quiz_raw.jpg': bender_quiz_raw,
+  'bender_worldsend_raw.jpg': bender_worldsend_raw,
+  'bender_donate_raw.jpg': bender_donate_raw,
+  'bender_profile_raw.jpg': bender_profile_raw,
+  'bender_agegate_raw.jpg': bender_agegate_raw,
+  'bendermobile_home.jpg': bendermobile_home,
+  'bendermobile_nhie.jpg': bendermobile_nhie,
+  'bendermobile_tod.jpg': bendermobile_tod,
+  'bendermobile_quiz.jpg': bendermobile_quiz,
+  'bendermobile_worldsend.jpg': bendermobile_worldsend,
+  'bendermobile_profile.jpg': bendermobile_profile,
 
 // piescimordelizal
   'pcml-home.jpg': pcml_home,
