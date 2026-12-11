@@ -6,6 +6,7 @@ import AgaresSaaSSetup from './agaressaasSetup';
 import RAGChatbotSetup from './ragchatbotSetup';
 import PiesCiMordeLizalSetup from './piescimordelizalSetup';
 import PersonalHQSetup from './personalhqSetup';
+import CSBIASetup from './csbiaSetup';
 
 const projectRegistry = [
   {
@@ -21,6 +22,13 @@ const projectRegistry = [
     installDate: '2024',
     size: '5.2 GB',
     usage: 'Frequently',
+  },
+  {
+    template: 'csbiaSetup',
+    data: CSBIASetup,
+    installDate: '2026-12',
+    size: '1.6 GB',
+    usage: 'Daily',
   },
   {
     template: 'agaressaasSetup',

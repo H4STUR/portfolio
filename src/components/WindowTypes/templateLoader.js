@@ -21,6 +21,8 @@ const loadTemplate = async (template) => {
         return (await import('../Templates/Setup/ragchatbotSetup')).default;
       case 'piescimordelizalSetup':
         return (await import('../Templates/Setup/piescimordelizalSetup')).default;
+      case 'csbiaSetup':
+        return (await import('../Templates/Setup/csbiaSetup')).default;
       case 'personalhqSetup':
         return (await import('../Templates/Setup/personalhqSetup')).default;
 

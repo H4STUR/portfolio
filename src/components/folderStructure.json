@@ -56,6 +56,7 @@
                         {
                             "Agares SaaS.exe": { "type": "Setup", "title": "Agares SaaS\nSetup.exe", "template": "agaressaasSetup" },
                             "Personal HQ.exe": { "type": "Setup", "title": "Personal HQ\nSetup.exe", "template": "personalhqSetup" },
+                            "CS-BIA.exe": { "type": "Setup", "title": "CS-BIA\nSetup.exe", "template": "csbiaSetup" },
                             "Party APP.exe": { "type": "Setup", "title": "Party APP\nSetup.exe", "template": "benderSetup" },
                             "Party APP Mobile.exe": { "type": "Setup", "title": "Party APP Mobile\nSetup.exe", "template": "bendermobileSetup" },
                             "Cookie Scanner.exe": { "type": "Setup", "title": "Cookie Scanner\nSetup.exe", "template": "cookiescannerSetup" },
