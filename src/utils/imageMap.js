@@ -44,6 +44,14 @@ import bendermobile_quiz from '../assets/images/projects/bendermobile/bendermobi
 import bendermobile_worldsend from '../assets/images/projects/bendermobile/bendermobile_worldsend.jpg';
 import bendermobile_profile from '../assets/images/projects/bendermobile/bendermobile_profile.jpg';
 
+// cs-bia
+import csbia_home from '../assets/images/projects/csbia/csbia_home.jpg';
+import csbia_forum from '../assets/images/projects/csbia/csbia_forum.jpg';
+import csbia_thread from '../assets/images/projects/csbia/csbia_thread.jpg';
+import csbia_profile from '../assets/images/projects/csbia/csbia_profile.jpg';
+import csbia_servers from '../assets/images/projects/csbia/csbia_servers.jpg';
+import csbia_donate from '../assets/images/projects/csbia/csbia_donate.jpg';
+
 // piescimordelizal
 import pcml_home from '../assets/images/projects/piescimordelizal/pcml-home.jpg';
 import pcml_oferta from '../assets/images/projects/piescimordelizal/pcml-oferta.jpg';
@@ -120,6 +128,14 @@ const imageMap = {
   'bendermobile_quiz.jpg': bendermobile_quiz,
   'bendermobile_worldsend.jpg': bendermobile_worldsend,
   'bendermobile_profile.jpg': bendermobile_profile,
+
+// cs-bia
+  'csbia_home.jpg': csbia_home,
+  'csbia_forum.jpg': csbia_forum,
+  'csbia_thread.jpg': csbia_thread,
+  'csbia_profile.jpg': csbia_profile,
+  'csbia_servers.jpg': csbia_servers,
+  'csbia_donate.jpg': csbia_donate,
 
 // piescimordelizal
   'pcml-home.jpg': pcml_home,
