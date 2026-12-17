@@ -113,6 +113,23 @@
                                 "agares_cms_payments":       { "type": "Image", "title": "payments.jpg",         "template": "agares_cms_payments.jpg",       "image": "agares_cms_payments.jpg" }
                             }
                         },
+                        "Personal HQ": { "type": "Folder", "title": "Personal HQ", "template": "FolderTemplate",
+                            "icons": {
+                                "hq_today": { "type": "Image", "title": "today.jpg", "template": "hq_today.jpg", "image": "hq_today.jpg" },
+                                "hq_task_panel": { "type": "Image", "title": "task_panel.jpg", "template": "hq_task_panel.jpg", "image": "hq_task_panel.jpg" },
+                                "hq_tasks": { "type": "Image", "title": "tasks.jpg", "template": "hq_tasks.jpg", "image": "hq_tasks.jpg" },
+                                "hq_board": { "type": "Image", "title": "board.jpg", "template": "hq_board.jpg", "image": "hq_board.jpg" },
+                                "hq_projects": { "type": "Image", "title": "projects.jpg", "template": "hq_projects.jpg", "image": "hq_projects.jpg" },
+                                "hq_project": { "type": "Image", "title": "project.jpg", "template": "hq_project.jpg", "image": "hq_project.jpg" },
+                                "hq_notes": { "type": "Image", "title": "notes.jpg", "template": "hq_notes.jpg", "image": "hq_notes.jpg" },
+                                "hq_files": { "type": "Image", "title": "files.jpg", "template": "hq_files.jpg", "image": "hq_files.jpg" },
+                                "hq_mail": { "type": "Image", "title": "mail.jpg", "template": "hq_mail.jpg", "image": "hq_mail.jpg" },
+                                "hq_mail_message": { "type": "Image", "title": "mail_message.jpg", "template": "hq_mail_message.jpg", "image": "hq_mail_message.jpg" },
+                                "hq_agents": { "type": "Image", "title": "agents.jpg", "template": "hq_agents.jpg", "image": "hq_agents.jpg" },
+                                "hq_approvals": { "type": "Image", "title": "approvals.jpg", "template": "hq_approvals.jpg", "image": "hq_approvals.jpg" },
+                                "hq_command_palette": { "type": "Image", "title": "command\npalette.jpg", "template": "hq_command_palette.jpg", "image": "hq_command_palette.jpg" }
+                            }
+                        },
                         "Bender": { "type": "Folder", "title": "Bender", "template": "FolderTemplate",
                             "icons": {
                                 "bender_landing":           { "type": "Image", "title": "landing.jpg",         "template": "bender_landing_raw.jpg",         "image": "bender_landing_raw.jpg" },
