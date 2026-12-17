@@ -37,6 +37,19 @@ import bender_worldsend_raw from '../assets/images/projects/bender/bender_worlds
 import bender_donate_raw from '../assets/images/projects/bender/bender_donate_raw.jpg';
 import bender_profile_raw from '../assets/images/projects/bender/bender_profile_raw.jpg';
 import bender_agegate_raw from '../assets/images/projects/bender/bender_agegate_raw.jpg';
+import hq_today from '../assets/images/projects/personalhq/hq_today.jpg';
+import hq_task_panel from '../assets/images/projects/personalhq/hq_task_panel.jpg';
+import hq_tasks from '../assets/images/projects/personalhq/hq_tasks.jpg';
+import hq_board from '../assets/images/projects/personalhq/hq_board.jpg';
+import hq_projects from '../assets/images/projects/personalhq/hq_projects.jpg';
+import hq_project from '../assets/images/projects/personalhq/hq_project.jpg';
+import hq_notes from '../assets/images/projects/personalhq/hq_notes.jpg';
+import hq_files from '../assets/images/projects/personalhq/hq_files.jpg';
+import hq_mail from '../assets/images/projects/personalhq/hq_mail.jpg';
+import hq_mail_message from '../assets/images/projects/personalhq/hq_mail_message.jpg';
+import hq_agents from '../assets/images/projects/personalhq/hq_agents.jpg';
+import hq_approvals from '../assets/images/projects/personalhq/hq_approvals.jpg';
+import hq_command_palette from '../assets/images/projects/personalhq/hq_command_palette.jpg';
 import bendermobile_home from '../assets/images/projects/bendermobile/bendermobile_home.jpg';
 import bendermobile_nhie from '../assets/images/projects/bendermobile/bendermobile_nhie.jpg';
 import bendermobile_tod from '../assets/images/projects/bendermobile/bendermobile_tod.jpg';
@@ -122,6 +135,19 @@ const imageMap = {
   'bender_donate_raw.jpg': bender_donate_raw,
   'bender_profile_raw.jpg': bender_profile_raw,
   'bender_agegate_raw.jpg': bender_agegate_raw,
+  'hq_today.jpg': hq_today,
+  'hq_task_panel.jpg': hq_task_panel,
+  'hq_tasks.jpg': hq_tasks,
+  'hq_board.jpg': hq_board,
+  'hq_projects.jpg': hq_projects,
+  'hq_project.jpg': hq_project,
+  'hq_notes.jpg': hq_notes,
+  'hq_files.jpg': hq_files,
+  'hq_mail.jpg': hq_mail,
+  'hq_mail_message.jpg': hq_mail_message,
+  'hq_agents.jpg': hq_agents,
+  'hq_approvals.jpg': hq_approvals,
+  'hq_command_palette.jpg': hq_command_palette,
   'bendermobile_home.jpg': bendermobile_home,
   'bendermobile_nhie.jpg': bendermobile_nhie,
   'bendermobile_tod.jpg': bendermobile_tod,
